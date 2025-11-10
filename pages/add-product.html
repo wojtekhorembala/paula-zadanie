@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webshop</title>
+    <link rel="stylesheet" href="../stylesheets/style.css">
+    <link rel="stylesheet" href="../stylesheets/add-product.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="brand">
+            <img class="brand-logo" src="../images/logo.PNG" alt="T-shirt logo">
+            <h6>Custom T-shirtzzz</h6>
+        </div>
+        <ul class="links">
+            <li><a href="#Home">Home</a></li>
+            <li><a href="#T-shirts">T-shirts</a></li>
+            <li><a href="#Pricing">Pricing</a></li>
+            <li><a href="#Custom">Custom</a></li>
+        <div class="admin-site">
+            <img class="admin-logo" src="../images/admin-icontje.jpg" alt="Admin Icon">
+            <li><a href="login.html" class="admin-link">Admin</a></li>
+        </div>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="left">
+            <a href="./webshop.html" class="back-btn">
+                <img src="../images/arrow-sm-left-svgrepo-com.svg" alt="">
+            </a>
+        </div>
+
+        <div class="right">
+            <nav class="breadcrumb">
+                <a href="../index.html">Home</a>
+                <span>></span>
+                <a href="./webshop.html">Webshop</a>
+                <span>></span>
+                <a class="current">Add</a>
+            </nav>
+
+            <div class="product">
+                <span>Add new shirt</span>
+
+                <div class="form">
+
+                    <div class="form-input">
+                        <span>Insert Picture</span>
+                    </div>
+
+                    <div class="form-details">
+                        <div class="input-wrapper">
+                            <label for="name">Name product:</label><br>
+                            <input type="text" id="name" name="name" value="">
+                        </div>
+                        <div class="input-wrapper">
+                            <label for="price">Price product:</label><br>
+                            <input type="number" id="price" name="price" value="">
+                        </div>
+                        <div class="input-wrapper">
+                            <label for="name">Description:</label><br>
+                            <input type="text" id="Description" name="Description" value="">
+                        </div>
+                        <div class="input-wrapper">
+                            <label for="name">Tags:</label><br>
+                            <input type="text" id="Tags" name="Tags" value="">
+                        </div>
+                    </div>
+                </div>
+
+                <button class="submit">Add item</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

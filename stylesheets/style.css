@@ -1,0 +1,156 @@
+html,
+body {
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #141414;
+
+
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    box-sizing: border-box;
+    padding: 5px 10px;
+    top: 0;
+    background-color: white;
+    position: fixed;
+    width: 100%;
+    height: 70px;
+}
+
+
+.brand {
+    display: flex;
+}
+
+h6 {
+    font-size: 12px;
+}
+
+.brand-logo {
+    height: 60px;
+    float: left;
+}
+
+.links {
+    display: flex;
+    margin-left: auto;
+    list-style: none;
+    gap: 20px;
+}
+
+ul li a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+
+.admin-site {
+    display: flex;
+    margin-left: auto;
+    padding-right: 30px;
+}
+
+.admin-logo {
+    height: 25px;
+}
+
+
+
+
+.background-pic {
+    height: 420px;
+    position: relative;
+}
+
+
+.title {
+    display: flex;
+    flex-direction: column;
+    font-size: 2rem;
+    text-align: center;
+    margin-top: 70px;
+    margin-bottom: 20px;
+}
+
+.button-start {
+    width: auto;
+    align-self: center;
+    background-color:
+}
+
+
+.main {
+    background-image: url('/images/tshirts.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-width: auto;
+    color: white;
+    width: 100vh;
+    padding: 40px;
+}
+
+
+
+
+
+
+
+
+
+
+    .footer content {
+        display: inline-block;
+        margin-top: 6rem;
+        margin-bottom: 6rem;
+        margin-left: 2.5rem;
+        margin-right: 2.5rem;
+
+    }
+
+    .footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 40px;
+        background-color: #222;
+        color: white;
+    }
+
+    .footer a {
+        color: white;
+        text-decoration: none;
+        margin-right: 15px;
+    }
+
+    .footer-left a img {
+        width: 24px;
+        height: 24px;
+        margin-right: 10px;
+    }
+
+      .breadcrumb {
+        font-size: 16px;
+        display: flex;
+        gap: 6px;
+        align-items: center;
+    }
+
+  .breadcrumb a {
+    color: #333;
+    text-decoration: none;
+  }
+
+  .breadcrumb a:hover {
+    text-decoration: underline;
+  }
+
+  .breadcrumb .current {
+    font-weight: 600;
+    color: #000;
+    pointer-events: none;
+    text-decoration: underline;
+  }

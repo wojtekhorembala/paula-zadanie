@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webshop</title>
+    <link rel="stylesheet" href="../stylesheets/style.css">
+    <link rel="stylesheet" href="../stylesheets/webshop.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="brand">
+            <img class="brand-logo" src="../images/logo.PNG" alt="T-shirt logo">
+            <h6>Custom T-shirtzzz</h6>
+        </div>
+        <ul class="links">
+            <li><a href="#Home">Home</a></li>
+            <li><a href="#T-shirts">T-shirts</a></li>
+            <li><a href="#Pricing">Pricing</a></li>
+            <li><a href="#Custom">Custom</a></li>
+        <div class="admin-site">
+            <img class="admin-logo" src="../images/admin-icontje.jpg" alt="Admin Icon">
+            <li><a href="login.html" class="admin-link">Admin</a></li>
+        </div>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="left">
+            <a href="../index.html" class="back-btn">
+                <img src="../images/arrow-sm-left-svgrepo-com.svg" alt="">
+            </a>
+
+            <div class="menu">
+                <div class="menu-keywords">
+                    <span class="menu-keywords-title">Keywords</span>
+
+                    <div class="keywords-list">
+                        <div class="keywords-list-item">
+                            <span>Spring</span>
+
+                            <button class="keyword-remove">
+                                <img src="../images/cancel-svgrepo-com.png" alt="">
+                            </button>
+                        </div>
+
+                        <div class="keywords-list-item">
+                            <span>Modern</span>
+
+                            <button class="keyword-remove">
+                                <img src="../images/cancel-svgrepo-com.png" alt="">
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-options">
+                    <div class="menu-options-item">
+                        <input type="checkbox" id="children" name="children" value="children">
+                        <label for="children">Children</label><br>
+                    </div>
+                    <div class="menu-options-item">
+                        <input type="checkbox" id="men" name="men" value="men">
+                        <label for="men">Men</label><br>
+                    </div>
+                    <div class="menu-options-item">
+                        <input type="checkbox" id="women" name="women" value="women">
+                        <label for="women">Women</label><br>
+                    </div>
+                </div>
+
+                <div class="menu-price">
+                    <div class="menu-price-header">
+                        <span>Max price:</span>
+                        <span>$0-100</span>
+                    </div>
+                    <input type="range" min="1" max="100" value="50" class="slider" id="range-price">
+                </div>
+            </div>
+        </div>
+
+        <div class="right">
+            <nav class="breadcrumb">
+                <a href="../index.html">Home</a>
+                <span>></span>
+                <a class="current">Webshop</a>
+            </nav>
+
+            <div class="filters">
+                <div class="search">
+                    <input type="text" placeholder="Search">
+                    <img src="../images/search-svgrepo-com.svg" alt="">
+                </div>
+                <div class="filters-right">
+                    <button class="filters-right-option">
+                        <span>New</span>
+                    </button>
+                    <button class="filters-right-option">
+                        <span>Price asc</span>
+                    </button>
+                    <button class="filters-right-option">
+                        <span>Price desc</span>
+                    </button>
+                    <button class="filters-right-option">
+                        <span>Rating</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="products">
+                <div class="item">
+                    <div class="item-img">
+                        <img src="https://topkoszulkipilka.pl/cdn/shop/files/9aa920f7ff1de082051ca16da7885621.webp?v=1753410606" alt="">
+                    </div>
+
+                    <div class="item-bottom">
+                        <div class="item-bottom-column">
+                            <span>Basic T-shirt</span>
+                            <span>$0</span>
+                        </div>
+                        <div class="item-bottom-column">
+                            <button class="edit">edit</button>
+                            <button class="remove">remove</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="item-img">
+                        <img src="https://topowekoszulkipilkarskie.pl/cdn/shop/files/9cfce9751ae3adc7577e65555ae12946_c44e95ca-8623-4a55-86e3-abc92ee37cfe_1066x.png?v=1751615175" alt="">
+                    </div>
+
+                    <div class="item-bottom">
+                        <div class="item-bottom-column">
+                            <span>Basic T-shirt</span>
+                            <span>$0</span>
+                        </div>
+                        <div class="item-bottom-column">
+                            <button class="edit">edit</button>
+                            <button class="remove">remove</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="item-img">
+                        <img src="https://topkoszulkipilka.pl/cdn/shop/files/InterMiamiCFHomeSoccerJersey2025.webp?v=1741601458&width=533" alt="">
+                    </div>
+
+                    <div class="item-bottom">
+                        <div class="item-bottom-column">
+                            <span>Basic T-shirt</span>
+                            <span>$0</span>
+                        </div>
+                        <div class="item-bottom-column">
+                            <button class="edit">edit</button>
+                            <button class="remove">remove</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="item-img">
+                        <img src="https://www.3stu.com.pl/wp-content/uploads/2024/07/przod-mokap-1-768x768.png" alt="">
+                    </div>
+
+                    <div class="item-bottom">
+                        <div class="item-bottom-column">
+                            <span>Basic T-shirt</span>
+                            <span>$0</span>
+                        </div>
+                        <div class="item-bottom-column">
+                            <button class="edit">edit</button>
+                            <button class="remove">remove</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="item-img">
+                        <img src="https://img4.dhresource.com/webp/m/0x0/f3/albu/ys/j/21/6456e411-a745-4060-b341-ceb8e496d404.png" alt="">
+                    </div>
+
+                    <div class="item-bottom">
+                        <div class="item-bottom-column">
+                            <span>Basic T-shirt</span>
+                            <span>$0</span>
+                        </div>
+                        <div class="item-bottom-column">
+                            <button class="edit">edit</button>
+                            <button class="remove">remove</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <a href="./add-product.html" class="add-new-item">
+                <img src="../images/add-circle-svgrepo-com.png" alt="">
+                <span>Add new item</span>
+            </a>
+        </div>
+    </div>
+</body>
+</html>

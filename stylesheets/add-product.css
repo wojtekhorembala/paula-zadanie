@@ -1,0 +1,101 @@
+.container {
+    display: flex;
+    flex-direction: row;
+    gap: 60px;
+    width: 100%;
+    min-height: 100svh;
+    padding-top: 70px;
+    box-sizing: border-box;
+    padding: 100px 25px 30px;
+}
+
+.container .left {
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.container .left .back-btn {
+    height: 40px;
+    width: 40px;
+    cursor: pointer;
+}
+
+.container .left .back-btn img {
+    height: 42px;
+}
+
+.product {
+    display: flex;
+    flex-direction: column;
+    margin-top: 80px;
+    gap: 20px;
+}
+
+.product .form {
+    height: 460px;
+    width: 400px;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+
+.form-input {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 300px;
+    width: 100%;
+}
+
+.form-details {
+    display: flex;
+    flex-direction: column;
+    height: 160px;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 20px;
+    gap: 12px;
+}
+
+.form-details .input-wrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 6px;
+}
+
+.form-details .input-wrapper label {
+    width: 100px;
+    font-size: 12px;
+}
+
+.form-details .input-wrapper input {
+    flex: 1;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+
+.submit {
+    height: 30px;
+    margin-top: 20px;
+    background-color: green;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    align-self: flex-start;
+}
+
+
+@media only screen and (max-width: 580px) {
+    .container {
+        flex-direction: column;
+    }
+    .container .left {
+        width: 100%;
+    }
+    .product .form {
+        width: 100%;
+    }
+}
